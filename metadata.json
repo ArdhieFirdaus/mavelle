@@ -1,0 +1,6 @@
+{
+  "name": "Mavelle",
+  "description": "Quiet luxury high-fashion brand landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

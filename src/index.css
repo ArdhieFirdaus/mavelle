@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@300;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface: #fcf9f8;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-outline: #cfc4c5;
+  --color-on-surface-variant: #4c4546;
+  --color-tertiary: #000000;
+  --color-on-tertiary: #ffffff;
+}
+
+body {
+  @apply bg-surface text-primary antialiased overflow-x-hidden font-sans;
+}
+
+.text-outline-dark {
+  -webkit-text-stroke: 1px rgba(0,0,0,0.1);
+  color: transparent;
+}
